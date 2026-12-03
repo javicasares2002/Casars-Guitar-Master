@@ -1,0 +1,17 @@
+{
+  "name": "Casars Guitar Master",
+  "short_name": "Casars Guitar",
+  "description": "Aprende a tocar la guitarra jugando: la app te escucha y te corrige.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#E8363C",
+  "theme_color": "#E8363C",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
